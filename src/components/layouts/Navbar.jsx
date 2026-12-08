@@ -1,14 +1,27 @@
-import React from 'react';
+
+import { Link } from 'react-router-dom';
 
 function Navbar() {
   return (
     <nav style={styles.navbar}>
       <div style={styles.logo}>DevPortal</div>
+
       <ul style={styles.navLinks}>
-        <li><a href="#home" style={styles.link}>Home</a></li>
-        <li><a href="#courses" style={styles.link}>Courses</a></li>
-        <li><a href="#projects" style={styles.link}>Projects</a></li>
-        <li><a href="#contact" style={styles.link}>Contact</a></li>
+        <li>
+          <Link to="/" style={styles.link}>Home</Link>
+        </li>
+
+        <li>
+          <Link to="/courses" style={styles.link}>Courses</Link>
+        </li>
+
+        <li>
+          <Link to="/projects" style={styles.link}>Projects</Link>
+        </li>
+
+        <li>
+          <Link to="/contact" style={styles.link}>Contact</Link>
+        </li>
       </ul>
     </nav>
   );
